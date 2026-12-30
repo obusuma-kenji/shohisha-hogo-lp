@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>デジタル消費者保護の提言</title>
+<meta name="description" content="情報セキュリティの自己責任から、社会全体による安全確保へ。動画・音声・漫画・スライド・提言書で読む、新井健司による個人の政策提言。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<style>
+/* 色を変えるときはこの行だけ直せば全体に反映されます */
+:root{--bg:#fff;--ink:#14263d;--sub:#45566b;--sky:#cfe5ee;--navy:#173a5e;--gold:#ffd35c;--line:#c3d3dc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.8 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(16px,calc((100% - 1180px)/2),4vw)}
+.sky{background:var(--sky)}.navy{background:var(--navy);color:#fff}
+h1,h2,h3,p,ol,ul,figure{margin:0}ol,ul{padding:0;list-style:none}
+h2{font-size:clamp(27px,3.6vw,42px);font-weight:900;line-height:1.3;text-wrap:balance;word-break:auto-phrase}
+h3{font-size:20px;font-weight:700;line-height:1.5}
+.lead{margin-top:14px;max-width:44em;color:var(--sub)}.navy .lead{color:#dbe8f1}
+small,.note{font-size:14px;line-height:1.7;color:var(--sub)}
+a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
+.btn.main{background:var(--gold)}.btn:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid #d9480f;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding-inline:max(8px,calc((100% - 1200px)/2))}
+nav a{flex:none;min-height:52px;display:flex;align-items:center;padding:0 13px;font-size:16px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}
+</style>
+<nav aria-label="ページ内の移動"><a href="#proposals">5つの提言</a><a href="#video">動画</a><a href="#audio">音声</a><a href="#manga">漫画</a><a href="#slides">スライド</a><a href="#document">提言書</a><a href="#consult">困ったとき</a></nav>
+
+<style>
+.hero{background:#c9dfeb;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch;min-height:min(640px,calc(100vh - 60px))}
+.hero>div{align-self:center;padding:40px 12px 40px max(16px,calc((100vw - 1180px)/2),4vw)}
+.hero h1{font-size:clamp(34px,4.6vw,58px);font-weight:900;line-height:1.25}.hero h1 span{display:inline-block}
+.hero .t{font-weight:700;font-size:18px;margin-bottom:14px;line-height:1.6}
+.hero .s{margin-top:18px;max-width:30em}.hero .b{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.hero img{width:100%;height:100%;object-fit:cover;-webkit-mask:linear-gradient(90deg,#0000,#000 22%);mask:linear-gradient(90deg,#0000,#000 22%)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.hero>div{padding:28px 16px 8px}.hero img{height:auto;aspect-ratio:1.45;-webkit-mask:linear-gradient(#0000,#000 18%);mask:linear-gradient(#0000,#000 18%)}}
+</style>
+<header class="hero">
+<div>
+<p class="t">デジタル社会における消費者保護の新たな枠組み</p>
+<h1><span>知らなくても</span><span>守られる社会へ。</span></h1>
+<p class="s">ブレーカーの内部構造を知らなくても、電気は安全に使えます。デジタルサービスの安全も、個人の技術知識だけに頼らない形へ。</p>
+<div class="b"><a class="btn main" href="#video">動画で見る（約7分半）</a><a class="btn" href="#manga">漫画で読む</a></div>
+<p class="note">提案者　新井 健司／2026年12月30日<br>令和9年度 埼玉県消費生活相談員 応募参考資料（個人の提案）</p>
+</div>
+<img src="hero.webp" width="1100" height="814" alt="異常な電流を受けてスイッチが自動で落ち、家を守っている分電盤のイラスト">
+</header>
+
+<style>
+.num{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px 64px;align-items:center}
+.bar{display:grid;gap:4px;margin-bottom:22px}.bar b{font-size:clamp(30px,4.6vw,54px);font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}.bar b small{font-size:18px;color:inherit}
+.bar i{display:block;height:34px;background:var(--line)}.bar:last-of-type i{background:var(--gold)}
+@media(max-width:760px){.num{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band num">
+<div><h2>相談は1年で約2万件増えた</h2><p class="lead">詐欺サイト、不審な通知、認証や権限の設定。利用者は日々、複雑な判断を迫られています。注意を呼びかけるだけでなく、安全な設計、事業者の責任、行政の連携、相談・救済を組み合わせることが必要です。</p></div>
+<div>
+<div class="bar"><span>2024年</span><b>246,480<small> 件</small></b><i style="width:92.4%"></i></div>
+<div class="bar"><span>2025年</span><b>266,734<small> 件</small></b><i style="width:100%"></i></div>
+<p class="note">インターネット通販の商品・サービスに関する相談件数。出典：消費者庁<a href="https://www.caa.go.jp/policies/policy/consumer_research/white_paper/assets/consumer_research_cms201_260612_33.pdf#page=32">『令和8年版消費者白書』図表Ⅰ-1-3-18</a></p>
+</div>
+</section>
+
+<style>
+.five{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;margin-top:34px;background:var(--navy);border:2px solid var(--navy)}
+.five li{grid-column:span 2;background:#fff;padding:24px}.five li:nth-child(-n+2){grid-column:span 3}.five li:first-child{background:var(--gold)}.five h3{font-size:23px;font-weight:900;margin-bottom:6px}
+@media(max-width:760px){.five li,.five li:nth-child(-n+2){grid-column:1/-1;padding:18px}}
+</style>
+<section class="band sky" id="proposals">
+<h2>安全を社会で支える、5つの重点提言</h2>
+<ol class="five">
+<li><h3>1. 安全な設計</h3><p>リスクに応じた認証、不正利用の検知、更新、警告やアクセス制御を整備する。</p></li>
+<li><h3>2. 責任分担</h3><p>各事業者の管理範囲と、説明・対応の役割を明確にする。</p></li>
+<li><h3>3. 相談の連携</h3><p>身近な消費生活相談を入口に、専門機関へ円滑につなぐ。</p></li>
+<li><h3>4. 安全行動の教育</h3><p>技術の暗記より、危険への気づき・被害回避・相談行動を重視する。</p></li>
+<li><h3>5. 被害救済</h3><p>申立ての負担軽減、説明、復旧支援、適切な補償を検討する。</p></li>
+</ol>
+</section>
+
+<style>
+.media{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px 36px;margin-top:30px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#fff;border-radius:6px}audio{display:block;width:100%}
+.ch button{display:grid;grid-template-columns:3.6em 1fr;gap:8px;width:100%;min-height:48px;align-items:center;text-align:start;background:none;border:0;border-bottom:1px solid #ffffff55;padding:9px 4px;line-height:1.5}
+.ch time{font-weight:700;font-variant-numeric:tabular-nums}.ch button:hover,.ch [aria-current]{background:var(--gold);color:var(--ink)}
+.light .ch button{border-color:var(--line)}
+@media(max-width:860px){.media{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band navy" id="video">
+<h2>動画でつかむ、提言の全体像</h2><p class="lead">7分32秒。見たいところを選ぶと、その場面から再生します。</p>
+<div class="media"><video id="v" controls playsinline preload="metadata" poster="video-poster.jpg" src="video.mp4">この環境では動画を再生できません。</video><ol class="ch" data-for="v"></ol></div>
+</section>
+
+<section class="band light" id="audio">
+<h2>音声の対談で、背景まで深く聴く</h2><p class="lead">15分40秒。「火を吹いたトースターの責任を、買った人に問うだろうか」という問いから始まる2人の対話です。</p>
+<div class="media"><div><audio id="a" controls preload="metadata" src="audio.mp3"></audio>
+<p class="note" style="margin-top:16px">終盤の「保護と自由の線引き」は、提言書の内容から一歩進めた問いかけです。</p></div><ol class="ch" data-for="a"></ol></div>
+</section>
+
+<style>
+.view{position:relative;margin-top:28px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.rail button{flex:0 0 min(100%,980px);scroll-snap-align:center;border:0;padding:0;background:#fff;border-radius:6px;overflow:hidden;cursor:zoom-in}
+.rail img{width:100%;height:auto}.docs .rail button{flex-basis:min(82%,440px);scroll-snap-align:start;border:1px solid var(--line)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:10px}.ctl output{font-weight:700;min-width:4.5em;text-align:center}
+.ctl .dl{margin-inline-start:auto}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#fff;color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+dialog .ctl{margin:0;padding:8px 12px;border-bottom:1px solid var(--line)}dialog .btn{padding:4px 16px}
+dialog .pan{overflow:auto;display:grid;place-items:safe center}dialog img{max-height:calc(100dvh - 90px)}
+dialog.big img{max-width:none;max-height:none;width:max(1600px,100vw)}dialog.big.tall img{width:max(1100px,100vw)}
+@media(max-width:600px){.ctl .dl{margin:0}}
+</style>
+<section class="band sky" id="manga">
+<h2>漫画「スマホを守る見えないブレーカー」</h2><p class="lead">宅配業者を名乗るSMSを受け取った会社員のミナ。消費生活相談員の従兄と、電気設備保安員の工藤さんに教わりながら、「デジタルのブレーカー」を知る全12ページです。</p>
+<div class="view" data-set="manga" data-n="12"></div>
+</section>
+
+<section class="band" id="slides">
+<h2>スライドで見る、課題から工程まで</h2><p class="lead">相談件数、責任の所在、5つの柱、相談対応の流れ、4段階の工程を図解した12枚です。</p>
+<div class="view" data-set="slide" data-n="12"></div>
+</section>
+
+<style>
+.dt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:40px}
+.dt li{display:grid;grid-template-columns:10.5em 1fr;gap:4px 14px;padding:11px 0;border-bottom:1px solid #8fb0c0}.dt b{font-weight:700}
+.dt h3{font-size:23px;font-weight:900;margin-bottom:8px}.dt .note{margin-top:12px}
+@media(max-width:860px){.dt{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){.dt li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sky docs" id="document">
+<h2>政策提言書（全3ページ）</h2><p class="lead">要旨1ページと詳細2ページ。動画・音声・漫画・スライドの元になった本文です。</p>
+<div class="view" data-set="proposal" data-n="3"></div>
+<div class="dt">
+<div><h3>だれが、何を担うか</h3><ul>
+<li><b>国・行政</b><span>既存制度との整合確認、基準整備・監督、啓発施策</span></li>
+<li><b>OS・ブラウザ事業者</b><span>安全な利用環境、更新・警告、使いやすい設定</span></li>
+<li><b>通信・クラウド事業者</b><span>担当する基盤の安全管理、障害時の案内</span></li>
+<li><b>Webサービス事業者</b><span>認証、個人情報の管理、不正利用防止、事故時の説明と対応</span></li>
+<li><b>消費生活センター</b><span>相談受付、助言・あっせん、関係機関への橋渡し</span></li>
+<li><b>利用者</b><span>基本的な注意、適切な利用、異常時の相談</span></li></ul>
+<p class="note">政策上の役割整理であり、個々の事故における現行法上の責任を一律に定めるものではありません。</p></div>
+<div><h3>4段階で進める工程（案）</h3><ol>
+<li><b>1. 現状把握</b><span>相談データ、既存制度、紹介先、現場の負担を把握</span></li>
+<li><b>2. 自治体で試行</b><span>相談の振分け手順と啓発教材を作成し、関係機関との接続を検証</span></li>
+<li><b>3. 制度の検討</b><span>国・自治体・事業者の役割、費用、人材、基準と救済のあり方を整理</span></li>
+<li><b>4. 展開・評価</b><span>段階的に拡充し、接続成功率、対応時間、再相談、利用者満足度などを評価して改善</span></li></ol>
+<p class="note">相談件数の増加は、相談しやすさの改善を示す場合もあります。件数の増減だけで成果を判断しません。</p></div>
+</div>
+</section>
+
+<style>
+#consult{background:var(--gold)}.act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin:30px 0}
+.act h3{font-size:clamp(23px,2.6vw,30px);font-weight:900;border-top:4px solid var(--ink);padding-top:14px;margin-bottom:4px}
+.tel{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;background:#fff;padding:22px 26px;border-radius:8px}.tel strong{font-size:clamp(54px,8vw,88px);line-height:1;font-weight:900}.tel p{flex:1 1 320px}
+#consult .note{color:var(--ink);margin-top:14px}
+@media(max-width:760px){.act{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="consult">
+<h2>あやしい画面に出会ったら、この3つ</h2>
+<ol class="act">
+<li><h3>危険に気づく</h3><p>宅配業者を名乗るSMSなど、不審な通知や画面を疑う。</p></li>
+<li><h3>いったん操作を止める</h3><p>入力を中止する。入力してしまったら、金融機関等の正規窓口へ速やかに連絡する。</p></li>
+<li><h3>正規の窓口に相談する</h3><p>原因が分からない段階でも相談できる。</p></li></ol>
+<div class="tel"><strong>188</strong><p><b>消費者ホットライン</b><br>契約・請求などの消費生活相談。技術的な問題は<a href="https://www.ipa.go.jp/security/anshin/about.html">IPA（情報処理推進機構）</a>、犯罪の疑いは警察へ。</p></div>
+<p class="note">このページは相談の受付窓口ではありません。</p>
+</section>
+
+<style>footer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;font-size:15px}footer h2{font-size:20px;margin-bottom:8px}footer li{margin-bottom:4px}footer a{overflow-wrap:anywhere}@media(max-width:760px){footer{grid-template-columns:minmax(0,1fr)}}</style>
+<footer class="band navy">
+<div><h2>提案者　新井 健司</h2><p>若年者の相談・研修経験と、社労士・行政書士としての知識を、県民に分かりやすい説明に生かしたいと考えています。</p>
+<p style="margin-top:14px">本ページは個人の提案であり、埼玉県その他の公的機関の見解ではありません。全ての危険を排除できるという意味ではなく、消費者安全法、個人情報保護法等との整合性・費用・効果の検証を要します。登場する人物と相談事例は架空です。</p></div>
+<div><h2>出典・参考</h2><ul>
+<li><a href="https://www.caa.go.jp/policies/policy/consumer_research/white_paper/assets/consumer_research_cms201_260612_33.pdf#page=32">消費者庁『令和8年版消費者白書』34頁</a></li>
+<li><a href="https://www.ppc.go.jp/personalinfo/legal/guidelines_tsusoku/">個人情報保護委員会『個人情報保護法ガイドライン（通則編）』</a></li>
+<li><a href="https://www.kokusen.go.jp/news/data/n-20231108_2.html">国民生活センター「フィッシング詐欺の相談が依然高水準」</a></li>
+<li><a href="https://www.ipa.go.jp/security/anshin/about.html">IPA「情報セキュリティに関する技術的なご相談」</a></li></ul>
+<p style="margin-top:14px">動画・漫画・スライドは Gemini Notebook の表示がある生成資料です。内容に違いがある場合は、提言書の記述を優先してください。</p></div>
+</footer>
+
+<dialog id="zoom" aria-label="拡大表示"><div class="ctl"><button class="btn" id="zp">前へ</button><output id="zn"></output><button class="btn" id="zx">次へ</button><button class="btn" id="zb">文字を拡大</button><button class="btn main" id="zc">閉じる</button></div><div class="pan"><img id="zi" alt=""></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const PDF={manga:'manga.pdf',slide:'slides.pdf',proposal:'proposal.pdf'};
+const names={manga:'漫画',slide:'スライド',proposal:'提言書'};
+const chapters={
+v:[[0,'はじめに'],[56,'分電盤のたとえ'],[112,'目に見えないインターネット'],[225,'消費者保護のギャップ'],[289,'政策提言：5つの柱'],[371,'新たなセーフティネット']],
+a:[[0,'トースターと自己責任'],[123,'画面の裏側で動く仕組み'],[228,'5つの提言'],[319,'なぜ「行動」を教えるのか'],[417,'相談員の現場と、責めない姿勢'],[603,'事業者の責任をどう考えるか'],[842,'保護と自由の線引き']]};
+const mm=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+document.querySelectorAll('.ch').forEach(o=>{
+  const k=o.dataset.for,m=$(k);
+  o.innerHTML=chapters[k].map(([t,n])=>`<li><button data-t="${t}"><time>${mm(t)}</time><span>${n}</span></button></li>`).join('');
+  const bs=[...o.querySelectorAll('button')];
+  o.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;m.currentTime=+b.dataset.t;m.play().catch(()=>{})});
+  m.addEventListener('timeupdate',()=>{let c=null;bs.forEach(b=>{if(m.currentTime>=+b.dataset.t)c=b;b.removeAttribute('aria-current')});c&&c.setAttribute('aria-current','true')});
+  m.addEventListener('play',()=>['v','a'].forEach(x=>x!==k&&$(x).pause()));
+});
+const src=(s,i,n)=>`${s}-${String(i).padStart(n>9?2:1,'0')}.webp`;
+let zs='manga',zk=1,zt=12;
+const show=()=>{$('zi').src=src(zs,zk,zt);$('zi').alt=`${names[zs]} ${zk}ページ`;$('zn').textContent=`${zk} / ${zt}`;$('zoom').classList.toggle('tall',zs==='proposal')};
+const step=d=>{zk=(zk-1+d+zt)%zt+1;show()};
+document.querySelectorAll('.view').forEach(w=>{
+  const s=w.dataset.set,n=+w.dataset.n,[W,H]=s==='proposal'?[1241,1754]:[1600,900];
+  w.innerHTML=`<div class="rail" tabindex="0" aria-label="${names[s]}">${Array.from({length:n},(_,i)=>`<button data-i="${i+1}" aria-label="${names[s]} ${i+1}ページを拡大"><img loading="lazy" width="${W}" height="${H}" src="${src(s,i+1,n)}" alt="${names[s]} ${i+1}ページ"></button>`).join('')}</div><div class="ctl"><button class="btn" data-d="-1">前へ</button><output>1 / ${n}</output><button class="btn" data-d="1">次へ</button><span class="note">画像を押すと拡大します</span>${PDF[s]?`<a class="btn main dl" href="${PDF[s]}" target="_blank" rel="noopener">PDFを開く</a>`:''}</div>`;
+  const r=w.querySelector('.rail'),it=[...r.children],out=w.querySelector('output');let cur=0;
+  const go=d=>{const x=Math.max(0,Math.min(n-1,cur+d)),c=it[x];r.scrollTo({left:c.offsetLeft-it[0].offsetLeft-(s==='proposal'?0:(r.clientWidth-c.offsetWidth)/2),behavior:'smooth'});cur=x;out.textContent=`${x+1} / ${n}`};
+  let tm;r.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{
+    const end=r.scrollLeft+r.clientWidth>=r.scrollWidth-4;let b=0,bd=1e9;
+    it.forEach((c,i)=>{const d=Math.abs(c.offsetLeft-it[0].offsetLeft-r.scrollLeft-(s==='proposal'?0:(r.clientWidth-c.offsetWidth)/2));if(d<bd){bd=d;b=i}});
+    if(s!=='proposal'){cur=end?n-1:r.scrollLeft<4?0:b;out.textContent=`${cur+1} / ${n}`}},120)});
+  w.addEventListener('click',e=>{const d=e.target.closest('[data-d]'),p=e.target.closest('[data-i]');if(d)go(+d.dataset.d);if(p){zs=s;zt=n;zk=+p.dataset.i;show();$('zoom').showModal()}});
+  r.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}});
+});
+$('zp').onclick=()=>step(-1);$('zx').onclick=()=>step(1);$('zc').onclick=()=>$('zoom').close();
+$('zb').onclick=()=>{$('zb').textContent=$('zoom').classList.toggle('big')?'全体を表示':'文字を拡大'};
+$('zoom').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d&&!$('zoom').classList.contains('big'))step(d)});
+}
+</script>
+</body>
+</html>
